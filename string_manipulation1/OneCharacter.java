@@ -1,4 +1,5 @@
 package string_manipulation1;
+
 public class OneCharacter{
     public static void main(String[] args){
         String firstName = "Suneil";
